@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sanjog Kasireddy
 
-<!--
-**kasireddysanjog30/kasireddysanjog30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AppSec → AI Application Security & AI Red Teaming → AI Security Engineer**
 
-Here are some ideas to get you started:
+Integrated M.Tech, Computer Software Engineering — VIT-AP University '27.
+Building toward Junior AppSec Engineer, then AI application security and AI red teaming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **[Collusion Attack Prevention in Secure Group Communication for VANETs](https://github.com/dinesh-2706/Collusion-Attack-Prevention-in-Secure-GroupCommunication-for-VANETs)** — Capstone (team of 4). Hierarchical Blinded TGDH protecting intermediate keys against leave-join collusion attacks; C++ cryptographic core (GMP), Python simulation, SUMO traffic modelling, forward/backward secrecy verification.
+- **LLM-Assisted Cybersecurity for Threat Analysis and Detection** — Python system applying LLMs to security logs and alerts for faster triage and structured threat analysis.
+
+## Skills
+
+Python · C++ · SQL · Network Security · Threat Detection & Analysis · Intrusion Detection · VANET Security · Large Language Models · NS-3 · SUMO · Git
+
+## Connect
+
+- LinkedIn: [linkedin.com/in/sanjog-kasireddy](https://www.linkedin.com/in/sanjog-kasireddy/)
+- Email: kasireddysanjog30@gmail.com
